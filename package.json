@@ -1,0 +1,1 @@
+{ "name": "herdr-usage-meter", "private": true, "type": "module", "scripts": { "test": "node --test test/rule.test.mjs" } }

@@ -1,0 +1,9 @@
+{
+  "place": "none",
+  "title": "Claude usage",
+  "overlay": { "kind": "popup", "width": 320, "height": 318 },
+  "palette": [
+    { "title": "Claude usage: read now", "command": "usage-meter.refresh", "words": "limits quota session weekly fable" },
+    { "title": "Claude usage: show limits", "command": "mod.open", "args": { "name": "usage-meter" }, "words": "limits quota session weekly fable" }
+  ]
+}
