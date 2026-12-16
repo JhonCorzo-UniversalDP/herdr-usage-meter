@@ -5,7 +5,8 @@ A [herdr-app](https://github.com) mod that puts your Claude Code plan usage in o
 ## The number on the chip
 
 - It shows the **current session** usage.
-- When the **weekly** or **Fable** limit reaches **80%**, that limit takes over if it is higher than the session.
+- When the **weekly** limit reaches **80%**, it takes over if it is higher than the session.
+- **Fable never sets the number.** It is a model-only limit: when it is full you can still work with other models. From 80% it shows as a small side tag ("Fable 93%", or "Fable paused" when full), and it is never red. Red means you are blocked.
 
 Example: session 21%, weekly 50%, Fable 35% → the chip shows **21%**.
 
@@ -13,7 +14,7 @@ Colors: green under 75%, amber 75–89%, red 90% and up.
 
 ## The popup
 
-Click the chip to see all three limits as colored progress bars, each with when it restarts.
+Click the chip to see session and weekly as colored progress bars, with Fable nested under weekly as a model limit. Each says when it restarts.
 
 ## Data
 
